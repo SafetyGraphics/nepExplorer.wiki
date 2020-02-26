@@ -1,12 +1,22 @@
 # 2020-02-26
 
-Action Items
-- Create github accounts - All
-- Review safetyGraphics vingettes - All
-- Lit review - Jim to send 3 papers :)
+## Agenda
+
+- Introductions
+- General Technical Intro
+  - Technical Overview of SafetyGraphics app
+  - Review Mockups
+  - Begin discussion of [technical approach](https://github.com/SafetyGraphics/nep-explorer/wiki/Development-Strategy) (R vs. js vs. hybrid)
+- Action Items
+
+## Action Items
+
+- [Create GitHub accounts](https://github.com/join) & send Jeremy user names - All
+- Review safetyGraphics [vingettes](https://cran.r-project.org/web/packages/safetyGraphics/index.html) - All
+- Lit review (3 papers) - Jim 
 - Create sample data set & upload to Github - Jim/Alkermes
-- Settings - Rho to provide technical spec
-- Meet again in 2 weeks - Jeremy
+- Create Settings Spec - Rho
+- Set up recurring meetings - Jeremy
 
 Then ... 
 - Prototyping
