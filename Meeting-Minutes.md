@@ -1,6 +1,6 @@
 # 2020-03-11
 
-## Agenda (Preliminary)
+## Agenda
 
 - Review action items from previous call
   - Demo [js prototype](https://bl.ocks.org/samussiah/raw/436c6ed7b40e04d618dc36187c405a5e/)
