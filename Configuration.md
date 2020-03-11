@@ -5,6 +5,42 @@ In addition to the standard Webcharts settings several custom settings not avail
 # Renderer-specific settings
 The sections below describe each nep-explorer setting as of version 0.1.0.
 
+## settings.id_col
+`string`
+
+a variable that contains IDs for each participant
+
+**default:** `"USUBJID"`
+
+
+
+## settings.visit_col
+`string`
+
+name of variable that captures visit name
+
+**default:** `"VISIT"`
+
+
+
+## settings.visitn_col
+`string`
+
+name of variable that captures sort order of visit
+
+**default:** `"VISITNUM"`
+
+
+
+## settings.studyday_col
+`string`
+
+name of variable that captures study day of visit
+
+**default:** `"DY"`
+
+
+
 ## settings.measure_col
 `string`
 
@@ -20,15 +56,6 @@ a variable that contains the names of each medical sign
 a variable that contains the results for each medical sign; non-numeric results are removed with a notification thrown to the log
 
 **default:** `"STRESN"`
-
-
-
-## settings.id_col
-`string`
-
-a variable that contains IDs for each participant
-
-**default:** `"USUBJID"`
 
 
 
