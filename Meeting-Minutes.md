@@ -16,8 +16,9 @@
 
 ## Action items
 
-- Rho to continue work on js prototype
-- Rho to provide mock .csv for R development
+- Rho to continue work on [js prototype](https://bl.ocks.org/samussiah/raw/436c6ed7b40e04d618dc36187c405a5e/)
+- Rho to provide [mock .csv](https://raw.githubusercontent.com/RhoInc/data-library/master/data/clinical-trials/renderer-specific/adbds.csv) for R development
+- Start work on static plots (if possible) - Neil, Lijuan & Isaac
 
 # 2020-02-26
 
