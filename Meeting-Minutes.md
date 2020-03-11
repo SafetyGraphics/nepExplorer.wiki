@@ -1,13 +1,23 @@
+# 2020-03-25
+## Agenda (Preliminary)
+- Rho to demo static R versions of safetyGraphics
+- Discuss framework for contributing to github 
+- Discuss next steps on js prototype
+
+
 # 2020-03-11
 
 ## Agenda
 
-- Review action items from previous call
-  - Demo [js prototype](https://bl.ocks.org/samussiah/raw/436c6ed7b40e04d618dc36187c405a5e/)
-  - Demo app updates?
-- Continue discussion of technical framework / Proposal for R/js interaction
-- Discuss framework for technical collaboration
-  - Intro to pull requests
+- Review action items from previous call.
+- Continue discussion of technical framework - Proposal for R/js interaction
+   - Decision: Use htmlwidgets for interactive graphic. Create static versions of graphic with R. 
+- Demo [js prototype](https://bl.ocks.org/samussiah/raw/436c6ed7b40e04d618dc36187c405a5e/)
+
+## Action items
+
+- Rho to continue work on js prototype
+- Rho to provide mock .csv for R development
 
 # 2020-02-26
 
