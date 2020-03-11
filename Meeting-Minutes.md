@@ -3,9 +3,11 @@
 ## Agenda (Preliminary)
 
 - Review action items from previous call
+  - Demo [js prototype](https://bl.ocks.org/samussiah/raw/436c6ed7b40e04d618dc36187c405a5e/)
+  - Demo app updates?
+- Continue discussion of technical framework / Proposal for R/js interaction
 - Discuss framework for technical collaboration
   - Intro to pull requests
-- Continue discussion of technical framework / Proposal for R/js interaction
 
 # 2020-02-26
 
