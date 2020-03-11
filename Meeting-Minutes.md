@@ -17,6 +17,7 @@
 
 - Continue work on [js prototype](https://bl.ocks.org/samussiah/raw/436c6ed7b40e04d618dc36187c405a5e/) - Spencer
 - Provide [mock .csv](https://raw.githubusercontent.com/RhoInc/data-library/master/data/clinical-trials/renderer-specific/adbds.csv) - Spencer
+- Make example static renderers open source - Becca
 - Start work on static charts in R - Neil, Lijuan & Isaac
 
 # 2020-02-26
