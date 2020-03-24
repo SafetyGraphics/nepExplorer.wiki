@@ -1,7 +1,8 @@
 # 2020-03-25
-## Agenda (Preliminary)
-- Rho to demo static R versions of safetyGraphics
-- Discuss framework for contributing to github 
+
+## Agenda
+- Demo static R versions in new [safetyCharts](https://github.com/SafetyGraphics/safetyCharts) repo
+- Create project in safetyCharts for next "sprint"
 - Discuss next steps on js prototype
 
 # 2020-03-11
