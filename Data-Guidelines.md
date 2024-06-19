@@ -8,19 +8,12 @@ Required Columns:
 
 Optional Columns:
 
-
-
+## Lab Dataset (e.g. ADLB or LB)
 
 Default Measures:
 
 
 Custom Fold Change Measures
-
-## Data structure
-one record per participant per timepoint per measure
-
-## Data specification
-required and optional variables:
 
 | Setting | Default | Data Type | Description | Required? |
 |:--------|:--------|:----------|:------------|:---------:|
