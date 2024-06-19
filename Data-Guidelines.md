@@ -1,4 +1,20 @@
-The Nephrotoxicity Explorer accepts [JSON](https://en.wikipedia.org/wiki/JSON) data of the format returned by [`d3.csv()`](https://github.com/d3/d3-3.x-api-reference/blob/master/CSV.md). The renderer visualizes clinical medical signs data with **one row per measurement** plus the required variables specified below.
+## Required Data Domains
+The Nephrotoxicity Explorer requires a subject-level demographics dataset, a one-row-per-measure laboratary dataset, and a one-row-per-measure vital signs dataset. For example, this would correspond to providing ADSL, ADLB, and ADVS datasets under the CDISC ADaM data standard. Example datasets for each of these in the appropriate format is provided [as part of this package](https://github.com/SafetyGraphics/nepExplorer/tree/master/data). Column-level requirements are provided below for each domain.
+
+## Subject-level Dataset (e.g. ADSL or DM)
+When a subject is selected within the creatinine scatterplot, the subject-level dataset is used to provide demographic information for the selected subject.
+
+Required Columns:
+
+Optional Columns:
+
+
+
+
+Default Measures:
+
+
+Custom Fold Change Measures
 
 ## Data structure
 one record per participant per timepoint per measure
