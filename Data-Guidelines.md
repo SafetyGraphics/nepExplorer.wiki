@@ -3,6 +3,7 @@ The Nephrotoxicity Explorer requires a:
 * subject-level demographics dataset (e.g. ADSL or DM)
 * one-row-per-measure laboratary dataset (e.g. ADLB or LB) 
 * one-row-per-measure vital signs dataset. (e.g. ADVS or VS)
+
 Example datasets for each of these in the appropriate format is provided [as part of this package](https://github.com/SafetyGraphics/nepExplorer/tree/master/data). Column-level requirements are provided below for each domain.
 
 ## Subject-level Dataset (e.g. ADSL or DM)
