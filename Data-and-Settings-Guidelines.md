@@ -16,9 +16,9 @@ When a subject is selected within the creatinine scatterplot, the subject-level 
 |:--------|:--------|:----------|:------------|:---------:|
 |`id_col`|_USUBJID_|**character**|Participant ID|**Yes**|
 |`treatment_col`|_TRT01P_|**string**|Planned Study Treatment Group|No|
-|`sex_col`|_SEX_|**number**|Participant Sex|No|
-|`race_col`|_RACE_|**number**|Participant Race|No|
-|`age_col`|_AGE_|**character**|Participant Age|No|
+|`sex_col`|_SEX_|**string**|Participant Sex|No|
+|`race_col`|_RACE_|**string**|Participant Race|No|
+|`age_col`|_AGE_|**string or number**|Participant Age or Age Group|No|
 
 ## Lab Dataset (e.g. ADLB or LB)
 
