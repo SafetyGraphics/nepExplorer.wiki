@@ -1,1 +1,0 @@
-Tech team meeting minutes have been moved to https://github.com/SafetyGraphics/SafetyGraphics.github.io/wiki/Technical-Team---Meeting-Minutes
