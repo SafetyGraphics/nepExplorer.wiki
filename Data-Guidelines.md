@@ -1,5 +1,9 @@
 ## Required Data Domains
-The Nephrotoxicity Explorer requires a subject-level demographics dataset, a one-row-per-measure laboratary dataset, and a one-row-per-measure vital signs dataset. For example, this would correspond to providing ADSL, ADLB, and ADVS datasets under the CDISC ADaM data standard. Example datasets for each of these in the appropriate format is provided [as part of this package](https://github.com/SafetyGraphics/nepExplorer/tree/master/data). Column-level requirements are provided below for each domain.
+The Nephrotoxicity Explorer requires a:
+* subject-level demographics dataset (e.g. ADSL or DM)
+* one-row-per-measure laboratary dataset (e.g. ADLB or LB) 
+* one-row-per-measure vital signs dataset. (e.g. ADVS or VS)
+Example datasets for each of these in the appropriate format is provided [as part of this package](https://github.com/SafetyGraphics/nepExplorer/tree/master/data). Column-level requirements are provided below for each domain.
 
 ## Subject-level Dataset (e.g. ADSL or DM)
 When a subject is selected within the creatinine scatterplot, the subject-level dataset is used to provide demographic information for the selected subject. Column-level specifications can be found in the table below:
