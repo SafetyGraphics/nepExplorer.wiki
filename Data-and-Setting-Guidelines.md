@@ -1,3 +1,4 @@
+# Data
 ## Required Data Domains
 The Nephrotoxicity Explorer requires a:
 * subject-level demographics dataset (e.g. ADSL or DM)
@@ -38,3 +39,5 @@ Custom Fold Change Measures
 |`normal_col_low`|_STNRLO_|**numeric**|a variable that contains the lower limit of normal of the medical sign||
 |`normal_col_high`|_STNRHI_|**numeric**|a variable that contains the upper limit of normal of the medical sign||
 |`filters[]`||**either**|an array of variables and metadata that will appear in the controls as data filters||
+
+# Settings
