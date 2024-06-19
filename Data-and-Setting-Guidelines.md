@@ -6,7 +6,7 @@ The Nephrotoxicity Explorer requires a:
 
 Example datasets for each of these in the required format is provided [as part of this package](https://github.com/SafetyGraphics/nepExplorer/tree/master/data) under their ADaM CDISC Standard names ADSL, ADLB, and ADVS. 
 
-Column-level requirements are provided below for each domain.
+Column-level requirements are provided below for each domain along with the respective metadata setting used to tell nepExplorer how to map the data to chart aesthetics. 
 
 ## Subject-level Dataset (e.g. ADSL or DM)
 When a subject is selected within the creatinine scatterplot, the subject-level dataset is used to provide demographic information for the selected subject. Column-level specifications can be found in the table below:
