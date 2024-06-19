@@ -1,6 +1,6 @@
 # Data
 ## Required Data Domains
-The Nephrotoxicity Explorer requires a:
+The Nephrotoxicity Explorer requires:
 * subject-level demographics dataset (e.g. ADSL or DM)
 * one-row-per-measure laboratary dataset (e.g. ADLB or LB) 
 * one-row-per-measure vital signs dataset. (e.g. ADVS or VS)
