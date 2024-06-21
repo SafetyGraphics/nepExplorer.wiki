@@ -57,7 +57,13 @@ nblah
 |`unit_col`|_STRESU_|**character**|a variable that contains the units of each medical sign||
 |`baseline_flag`|_ABLFL_|**character**|Column for assigning baseline visits||
 
-### Field-level Specifications
+### Field-level Specificationsa
+| Setting | Column | Description | Required? | 
+| SYSBP | measure_col | Value used for Systolic Blood Pressure in the specified measure column | No |  
+| DIABP | measure_col | Value used for Diastolic Blood Pressure in the specified measure column | No |  
 
+<!--EndFragment-->
+</body>
+</html>
 
 # Settings
