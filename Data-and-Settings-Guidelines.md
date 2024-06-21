@@ -59,6 +59,7 @@ nblah
 
 ### Field-level Specificationsa
 | Setting | Column | Description | Required? | 
+|:--------|:--------|:----------|:------------|:---------:|
 | SYSBP | measure_col | Value used for Systolic Blood Pressure in the specified measure column | No |  
 | DIABP | measure_col | Value used for Diastolic Blood Pressure in the specified measure column | No |  
 
