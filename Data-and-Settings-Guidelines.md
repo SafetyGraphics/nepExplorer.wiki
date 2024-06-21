@@ -38,7 +38,7 @@ nblah
 |`studyday_col`|_DY_|**number**|study day of visit|**Yes**|
 |`measure_col`|_TEST_|**character**|a variable that contains the names of each medical sign|**Yes**|
 |`value_col`|_STRESN_|**numeric**|a variable that contains the results for each medical sign; non-numeric results are removed with a notification thrown to the log|**Yes**|
-|`unit_col`|_STRESU_|**character**|a variable that contains the units of each medical sign||
+|`unit_col`|_STRESU_|**character**|a variable that contains the units of each medical sign|
 |`baseline_flag`|_ABLFL_|**character**|Column for assigning baseline visits||
 
 ### Field-level Specifications
@@ -60,8 +60,8 @@ nblah
 ### Field-level Specificationsa
 | Setting | Column | Description | Required? | 
 |:--------|:--------|:----------|:------------|:---------:|
-| SYSBP | measure_col | Value used for Systolic Blood Pressure in the specified measure column | No |  
-| DIABP | measure_col | Value used for Diastolic Blood Pressure in the specified measure column | No |  
+| `SYSBP` | measure_col | Value used for Systolic Blood Pressure in the specified measure column | No |  
+| `DIABP` | measure_col | Value used for Diastolic Blood Pressure in the specified measure column | No ||
 
 <!--EndFragment-->
 </body>
