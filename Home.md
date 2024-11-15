@@ -1,4 +1,4 @@
-Welcome to the nepExplorer wiki! We've compiled a series of pages to guide and inform your usage of the nepExplorer package.
+Welcome to the nepExplorer wiki! We've compiled a series of resources to guide and inform your usage of the nepExplorer package.
 
 Contents:
 * [nepExplorer User Manual and Clinical Workflow](https://github.com/SafetyGraphics/nepExplorer/wiki/1.-nepExplorer-User-Manual-and-Clinical-Workflow-(v0.5)) provides a clinical-informed guidance on how to understand and use the nepExplorer app for clinical decision making.
